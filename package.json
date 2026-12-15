@@ -1,0 +1,12 @@
+{
+  "name": "browser-agent-workbench",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Local sandbox web-form server and browser-agent action evaluator.",
+  "scripts": {
+    "start": "node src/sandbox-server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "author": "Rayees Yousuf",
+  "license": "MIT"
+}
